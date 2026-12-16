@@ -1,0 +1,20 @@
+MINISTERIO DE SOSTÉN PROPIO SOLDADOS DE JESÚS — SITIO WEB COMPLETO
+
+Archivos:
+- index.html: página completa
+- styles.css: diseño adaptable a móvil y escritorio
+- script.js: menú móvil y año automático
+- assets/: logotipo y portadas facilitadas para los estudios
+
+Vista previa:
+- Extrae el ZIP y abre index.html en Chrome.
+
+IMPORTANTE SOBRE GOOGLE SITES:
+Google Sites no permite importar un sitio completo desde un ZIP/HTML. Este paquete es una página web completa que puede publicarse en un alojamiento estático (por ejemplo GitHub Pages o Netlify), o servir como referencia visual y de textos para recrearla en Google Sites.
+Si el objetivo es seguir usando Google Sites, habrá que copiar los textos y subir las imágenes desde el editor; no hay un botón de importar ZIP.
+
+Pendiente antes de presentarlo como información oficial:
+- Confirmar historia, misión, visión y datos del ministerio.
+- Añadir WhatsApp, redes sociales y correo oficiales.
+- Añadir enlaces reales de descarga de las aplicaciones.
+Los datos no proporcionados se dejaron como espacios por completar; no se inventaron contactos ni afirmaciones institucionales.
